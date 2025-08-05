@@ -1,0 +1,48 @@
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m🚀 BeSmart API server running on port 8080[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m📊 Environment: development[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m🔗 Frontend URL: http://localhost:3000[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m📚 API Documentation: http://localhost:8080/api/docs[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m🏥 Health Check: http://localhost:8080/health[39m
+2025-08-06 00:53:40:5340 [37mdebug[39m: [37mDatabase Operation[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m✅ MongoDB connected successfully in 23ms[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m✅ Database connected successfully[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32mCache service disabled (Redis not available)[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m✅ Cache service initialized[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32mMetrics service initialized[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m✅ Metrics service initialized[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32mSocket service initialized[39m
+2025-08-06 00:53:40:5340 [32minfo[39m: [32m✅ Socket service initialized[39m
+2025-08-06 00:53:50:5350 [37mdebug[39m: [37mRequest started[39m
+2025-08-06 00:53:50:5350 [37mdebug[39m: [37mRequest completed successfully[39m
+2025-08-06 00:53:50:5350 [32minfo[39m: [32m::1 - - [05/Aug/2025:21:53:50 +0000] "GET /health HTTP/1.1" 200 203 "-" "curl/8.7.1"[39m
+2025-08-06 00:53:57:5357 [37mdebug[39m: [37mRequest started[39m
+2025-08-06 00:53:57:5357 [37mdebug[39m: [37mRequest validation successful[39m
+2025-08-06 00:53:57:5357 [37mdebug[39m: [37mPassword hashed successfully[39m
+2025-08-06 00:53:57:5357 [37mdebug[39m: [37mJWT token generated successfully[39m
+2025-08-06 00:53:57:5357 [32minfo[39m: [32mUser registered successfully[39m
+2025-08-06 00:53:57:5357 [32minfo[39m: [32mUser registration completed[39m
+2025-08-06 00:53:57:5357 [37mdebug[39m: [37mRequest completed successfully[39m
+2025-08-06 00:53:57:5357 [32minfo[39m: [32m::1 - - [05/Aug/2025:21:53:57 +0000] "POST /api/auth/register HTTP/1.1" 201 670 "-" "curl/8.7.1"[39m
+2025-08-06 00:54:07:547 [37mdebug[39m: [37mRequest started[39m
+2025-08-06 00:54:07:547 [33mwarn[39m: [33mValidation error[39m
+2025-08-06 00:54:07:547 [31merror[39m: [31mApplication Error Validation error: First name is required, Last name is required, Phone number is required, Email is required, Password is required[39m
+2025-08-06 00:54:07:547 [33mwarn[39m: [33mRequest completed with error[39m
+2025-08-06 00:54:07:547 [32minfo[39m: [32m::1 - - [05/Aug/2025:21:54:07 +0000] "POST /api/auth/register HTTP/1.1" 400 1523 "-" "curl/8.7.1"[39m
+2025-08-06 00:56:28:5628 [37mdebug[39m: [37mRequest started[39m
+2025-08-06 00:56:28:5628 [33mwarn[39m: [33mValidation error[39m
+2025-08-06 00:56:28:5628 [31merror[39m: [31mApplication Error Validation error: Please enter a valid phone number[39m
+2025-08-06 00:56:28:5628 [33mwarn[39m: [33mRequest completed with error[39m
+2025-08-06 00:56:28:5628 [32minfo[39m: [32m::1 - - [05/Aug/2025:21:56:28 +0000] "POST /api/auth/register HTTP/1.1" 400 - "http://localhost:3001/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"[39m
+2025-08-06 00:57:10:5710 [37mdebug[39m: [37mRequest started[39m
+2025-08-06 00:57:10:5710 [37mdebug[39m: [37mRequest validation successful[39m
+2025-08-06 00:57:10:5710 [37mdebug[39m: [37mPassword hashed successfully[39m
+2025-08-06 00:57:10:5710 [37mdebug[39m: [37mJWT token generated successfully[39m
+2025-08-06 00:57:10:5710 [32minfo[39m: [32mUser registered successfully[39m
+2025-08-06 00:57:10:5710 [32minfo[39m: [32mUser registration completed[39m
+2025-08-06 00:57:10:5710 [37mdebug[39m: [37mRequest completed successfully[39m
+2025-08-06 00:57:10:5710 [32minfo[39m: [32m::1 - - [05/Aug/2025:21:57:10 +0000] "POST /api/auth/register HTTP/1.1" 201 670 "-" "curl/8.7.1"[39m
+2025-08-06 00:59:48:5948 [37mdebug[39m: [37mRequest started[39m
+2025-08-06 00:59:48:5948 [33mwarn[39m: [33mValidation error[39m
+2025-08-06 00:59:48:5948 [31merror[39m: [31mApplication Error Validation error: Please enter a valid phone number[39m
+2025-08-06 00:59:48:5948 [33mwarn[39m: [33mRequest completed with error[39m
+2025-08-06 00:59:48:5948 [32minfo[39m: [32m::1 - - [05/Aug/2025:21:59:48 +0000] "POST /api/auth/register HTTP/1.1" 400 - "http://localhost:3001/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"[39m
